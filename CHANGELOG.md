@@ -3,6 +3,16 @@
 Merged pull requests, grouped by week and kind. Written once a week by the changelog job
 (repository ci-images); edit by hand only to add what a title does not say.
 
+## 2026-W52 (2026-12-21 to 2026-12-27)
+
+### Documentation
+
+- Checkout v7 im Workflow-Beispiel ([#20](https://git.infra-heroes.de/InfraHeroes/hero-showcase/pulls/20))
+
+### Other
+
+- Einheitliche Repo-Struktur und Code-Qualitaet ([#19](https://git.infra-heroes.de/InfraHeroes/hero-showcase/pulls/19))
+
 ## 2026-W47 (2026-11-16 to 2026-11-22)
 
 ### CI and build
